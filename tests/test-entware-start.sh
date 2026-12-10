@@ -11,7 +11,6 @@ NFQWS_BIN=false
 
 run_service() (
   set +e  # The production dispatcher continues after stop reports a stopped daemon.
-  SERVICE_ACTION=$1
   . "$repo/etc/init.d/common"
   ndmc_cli() { :; }
   validate_config() { :; }
